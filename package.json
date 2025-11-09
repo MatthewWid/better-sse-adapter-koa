@@ -1,0 +1,29 @@
+{
+  "name": "bsse-uexpress",
+  "version": "0.1.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "server": "tsx watch src/server.ts",
+    "client": "tsx src/client.ts"
+  },
+  "keywords": [],
+  "author": "Matthew W. <matthew.widdi@gmail.com> (https://mwid.dev)",
+  "license": "MIT",
+  "packageManager": "pnpm@10.20.0",
+  "type": "module",
+  "dependencies": {
+    "@koa/router": "^14.0.0",
+    "better-sse": "link:../better-sse",
+    "eventsource": "^4.0.0",
+    "koa": "^3.1.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.5",
+    "@types/koa": "^3.0.1",
+    "@types/koa__router": "^12.0.5",
+    "@types/node": "^24.10.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
